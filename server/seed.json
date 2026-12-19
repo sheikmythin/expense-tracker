@@ -1,0 +1,27 @@
+
+[
+  {
+    "title": "Groceries",
+    "amount": 1850,
+    "category": "Food",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Electricity Bill",
+    "amount": 1200,
+    "category": "Bills",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Bus Ticket",
+    "amount": 500,
+    "category": "Travel",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Shopping",
+    "amount": 2500,
+    "category": "Shopping",
+    "date": "2026-12-15"
+  }
+]
